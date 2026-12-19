@@ -103,6 +103,14 @@ aside a:hover {
     transition: transform 0.4s ease;
 }
 
+#top-drawer {
+    top: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-top: 30px;
+}
+
 #top-drawer:hover {
     transform: translateY(-155px);
 }
@@ -118,6 +126,31 @@ aside a:hover {
 
 #left-drawer:hover {
     transform: translateX(-245px);
+}
+
+#right-drawer {
+    top: 25px;
+    left: -0px;
+    width: 220px;
+    height: 210px;
+    padding-left: 130px;
+    padding-right: 140px;
+}
+
+#right-drawer:hover {
+    transform: translateX(345px);
+}
+
+#bottom-drawer {
+    top: 124px;
+    left: 80px;
+    width: 300px;
+    height: 165px;
+    padding-top: 20px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(155px);
 }
 
 article,
@@ -141,14 +174,6 @@ ul {
     margin: 0;
     padding-left: 20px;
     text-align: left;
-}
-
-#top-drawer {
-    top: -24px;
-    left: 80px;
-    width: 300px;
-    height: 185px;
-    padding-top: 30px;
 }
 
 figure img {
