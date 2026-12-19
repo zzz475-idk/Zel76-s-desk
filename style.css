@@ -130,15 +130,15 @@ aside a:hover {
 
 #right-drawer {
     top: 25px;
-    left: -0px;
+    left: 210px;
     width: 220px;
     height: 210px;
-    padding-left: 130px;
-    padding-right: 140px;
+    padding-left: 30px;
+    padding-right: 32px;
 }
 
 #right-drawer:hover {
-    transform: translateX(345px);
+    transform: translateX(245px);
 }
 
 #bottom-drawer {
